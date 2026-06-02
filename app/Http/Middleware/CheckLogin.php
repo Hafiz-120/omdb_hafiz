@@ -16,9 +16,9 @@ class CheckLogin
      */
     public function handle(Request $request, Closure $next): Response
     {
-        if (!session('logged_in')){
-            Log::info('User not logged in - redirecting');
-            return redirect()->route('login')->with('error', 'Unauthrized');
+        if (!session('logged_in')) {
+            Log::info('user not logged in - redirecting');
+            return redirect()->route('login')->with('error', 'Anda harus login terlebih dahulu');
         }
         return $next($request);
     }

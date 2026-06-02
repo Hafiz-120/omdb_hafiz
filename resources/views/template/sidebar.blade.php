@@ -1,18 +1,18 @@
-<div class="main-sidebar sidebar-style-2">
+      <div class="main-sidebar sidebar-style-2">
         <aside id="sidebar-wrapper">
           <div class="sidebar-brand">
-            <a href="index.html">Ranells</a>
+            <a href="index.html">OMDBs Zey</a>
           </div>
           <div class="sidebar-brand sidebar-brand-sm">
-            <a href="#">OZ</a>
+            <a href="index.html">OZ</a>
           </div>
           <ul class="sidebar-menu">
             <li class="menu-header">{{__('PAGES') }}</li>
             <li class="dropdown active">
               <a href="#" class="nav-link has-dropdown"><i class="fas fa-film"></i><span>{{__('Movies') }}</span></a>
               <ul class="dropdown-menu">
-                <li class=active><a class="nav-link" href="{{ route('dashboard') }}">{{__('Search Movies') }}</a></li>
-                <li><a class="nav-link" href="{{ route('favorite')}}">{{__('Favorite Movies') }}</a></li>
+                <li  class="{{ Route::is('dashboard ') ? 'active' : '' }}"><a class="nav-link" href="{{ route('dashboard') }}">{{__('Search Movies') }}</a></li>
+                <li  class="{{ Route::is('favorites') ? 'active' : '' }}"><a class="nav-link" href="{{ route('favorites.index') }}">{{__('Favorite Movies') }}</a></li>
               </ul>
-            </li> 
-</div>
+            </li>
+      </div>
